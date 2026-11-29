@@ -36,4 +36,4 @@ Security
 Passwords must be hashed, database queries must use prepared statements, and protected pages must verify authentication and authorization.
 
 Author
-Student Name: [Your Name] Course: B.Tech AIML Practical: 15
+Student Name: PRATHMA SUTHAR Course: B.Tech AIML Practical: 15
